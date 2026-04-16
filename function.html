@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Clicker Game</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #score {
+            font-size: 24px;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Clicker Game 🎮</h1>
+
+    <p>Your Score:</p>
+    <p id="score">0</p>
+
+    <!-- Button with onclick event -->
+    <button onclick="increaseScore()">Click Me!</button>
+
+    <button onclick="resetScore()">Reset</button>
+
+    <script>
+        // Declare a variable
+        let score = 0;
+
+        // Function to increase score
+        function increaseScore() {
+            score = score + 1;   // or score++
+            document.getElementById("score").innerHTML = score;
+        }
+
+        // Function to reset score
+        function resetScore() {
+            score = 0;
+            document.getElementById("score").innerHTML = score;
+        }
+    </script>
+
+</body>
+</html>
